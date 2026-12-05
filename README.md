@@ -8,3 +8,11 @@ Utilities of `std::string`.
 ## Install
 
 Copy the `include/pqrs` directory into your include directory.
+
+## Refreshing vendored dependencies
+
+Run the following command from the repository root.
+
+```shell
+make -C vendor update
+```
